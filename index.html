@@ -1,112 +1,96 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oasis Complex — Live Playlist</title>
+<style>
+  body {
+    margin:0;
+    background-color:#EDC9AF;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    overflow-x:hidden;
+  }
+  header {
+    padding:20px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    color:#333;
+  }
+  .playlist-container {
+    display:flex;
+    justify-content:center;
+    padding:40px 0;
+    position:relative;
+  }
+  iframe {
+    border-radius:12px;
+    border:none;
+  }
+  .floating-track {
+    position:absolute;
+    font-size:14px;
+    color:#333;
+    white-space:nowrap;
+    user-select:none;
+    pointer-events:none;
+    animation: float 10s infinite alternate;
+  }
+  @keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+  }
+</style>
 </head>
 <body>
-<p class="p1">&lt;!doctype html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1">&lt;meta charset="utf-8"&gt;</p>
-<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</p>
-<p class="p1">&lt;title&gt;Oasis Complex — Live Playlist&lt;/title&gt;</p>
-<p class="p1">&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin:0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>background-color:#EDC9AF;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>overflow-x:hidden;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>header {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>padding:20px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size:24px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-weight:bold;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>color:#333;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.playlist-container {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>padding:40px 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>position:relative;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>iframe {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>border-radius:12px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>border:none;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.floating-track {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size:14px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>color:#333;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>white-space:nowrap;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>user-select:none;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:none;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>animation: float 10s infinite alternate;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>@keyframes float {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>0% { transform: translateY(0px); }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>50% { transform: translateY(-20px); }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>100% { transform: translateY(0px); }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1">&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;header&gt;OASIS COMPLEX — Live Playlist&lt;/header&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;div class="playlist-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;iframe src="https://open.spotify.com/embed/playlist/3Wb8f87vAgVDZD1xnZrfjR" width="400" height="380" allowtransparency="true" allow="encrypted-media"&gt;&lt;/iframe&gt;</p>
-<p class="p1">&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;script&gt;</p>
-<p class="p1">const clientId = '1cefc2cf983c4b589ec58227faa62cdb';</p>
-<p class="p1">const playlistId = '3Wb8f87vAgVDZD1xnZrfjR';</p>
-<p class="p2"><br></p>
-<p class="p1">async function getToken() {</p>
-<p class="p1"><span class="Apple-converted-space">  </span>const response = await fetch('https://accounts.spotify.com/api/token', {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>method:'POST',</p>
-<p class="p1"><span class="Apple-converted-space">    </span>headers: {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>'Authorization':'Basic ' + btoa(clientId + ':'),</p>
-<p class="p1"><span class="Apple-converted-space">      </span>'Content-Type':'application/x-www-form-urlencoded'</p>
-<p class="p1"><span class="Apple-converted-space">    </span>},</p>
-<p class="p1"><span class="Apple-converted-space">    </span>body:'grant_type=client_credentials'</p>
-<p class="p1"><span class="Apple-converted-space">  </span>});</p>
-<p class="p1"><span class="Apple-converted-space">  </span>const data = await response.json();</p>
-<p class="p1"><span class="Apple-converted-space">  </span>return data.access_token;</p>
-<p class="p1">}</p>
-<p class="p2"><br></p>
-<p class="p1">async function fetchTracks() {</p>
-<p class="p1"><span class="Apple-converted-space">  </span>const token = await getToken();</p>
-<p class="p1"><span class="Apple-converted-space">  </span>const res = await fetch(`https://api.spotify.com/v1/playlists/${playlistId}/tracks`, {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>headers:{ 'Authorization':`Bearer ${token}` }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>});</p>
-<p class="p1"><span class="Apple-converted-space">  </span>const data = await res.json();</p>
-<p class="p1"><span class="Apple-converted-space">  </span>return data.items.map(item =&gt; item.track.name);</p>
-<p class="p1">}</p>
-<p class="p2"><br></p>
-<p class="p1">fetchTracks().then(tracks =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">  </span>const container = document.querySelector('.playlist-container');</p>
-<p class="p1"><span class="Apple-converted-space">  </span>tracks.forEach(track =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const el = document.createElement('div');</p>
-<p class="p1"><span class="Apple-converted-space">    </span>el.className = 'floating-track';</p>
-<p class="p1"><span class="Apple-converted-space">    </span>el.textContent = track;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>el.style.left = Math.random()*window.innerWidth*0.8 + 'px';</p>
-<p class="p1"><span class="Apple-converted-space">    </span>el.style.top = Math.random()*window.innerHeight*0.8 + 'px';</p>
-<p class="p1"><span class="Apple-converted-space">    </span>el.style.animationDuration = (8 + Math.random()*5) + 's';</p>
-<p class="p1"><span class="Apple-converted-space">    </span>container.appendChild(el);</p>
-<p class="p1"><span class="Apple-converted-space">  </span>});</p>
-<p class="p1">});</p>
-<p class="p1">&lt;/script&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+
+<header>OASIS COMPLEX — Live Playlist</header>
+
+<div class="playlist-container">
+  <iframe src="https://open.spotify.com/embed/playlist/3Wb8f87vAgVDZD1xnZrfjR" width="400" height="380" allowtransparency="true" allow="encrypted-media"></iframe>
+</div>
+
+<script>
+const clientId = '1cefc2cf983c4b589ec58227faa62cdb';
+const playlistId = '3Wb8f87vAgVDZD1xnZrfjR';
+
+async function getToken() {
+  const response = await fetch('https://accounts.spotify.com/api/token', {
+    method:'POST',
+    headers: {
+      'Authorization':'Basic ' + btoa(clientId + ':'),
+      'Content-Type':'application/x-www-form-urlencoded'
+    },
+    body:'grant_type=client_credentials'
+  });
+  const data = await response.json();
+  return data.access_token;
+}
+
+async function fetchTracks() {
+  const token = await getToken();
+  const res = await fetch(`https://api.spotify.com/v1/playlists/${playlistId}/tracks`, {
+    headers:{ 'Authorization':`Bearer ${token}` }
+  });
+  const data = await res.json();
+  return data.items.map(item => item.track.name);
+}
+
+fetchTracks().then(tracks => {
+  const container = document.querySelector('.playlist-container');
+  tracks.forEach(track => {
+    const el = document.createElement('div');
+    el.className = 'floating-track';
+    el.textContent = track;
+    el.style.left = Math.random()*window.innerWidth*0.8 + 'px';
+    el.style.top = Math.random()*window.innerHeight*0.8 + 'px';
+    el.style.animationDuration = (8 + Math.random()*5) + 's';
+    container.appendChild(el);
+  });
+});
+</script>
+
 </body>
 </html>
