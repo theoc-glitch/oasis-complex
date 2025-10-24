@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oasis Complex — Playlist</title>
+  <meta name="description" content="Playlist page inspired by Curves by Sean Brown, recreated as Oasis Complex" />
+  <style>
+    :root{--bg:#0b0b0b;--muted:#9a9a9a;--accent:#f3f3f3}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg);color:var(--accent);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:32px}
+    header{display:flex;align-items:center;gap:24px;padding:24px 0}
+    .logo{font-weight:700;letter-spacing:1px;font-size:18px}
+    nav{margin-left:auto}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:32px;align-items:center;padding:48px 0}
+    .hero h1{font-size:44px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 20px}
+    .cta{display:flex;gap:12px;align-items:center}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.12);padding:10px 14px;border-radius:8px;color:var(--accent);text-decoration:none;font-weight:600}
+    .playlist-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,0.6)}
+    iframe{width:100%;border-radius:8px;border:0}
+    .tracks{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+    .track{padding:14px;border-radius:10px;background:rgba(255,255,255,0.02);display:flex;gap:12px;align-items:center}
+    .track img{width:64px;height:64px;border-radius:6px;object-fit:cover}
+    .meta{line-height:1}
+    .meta .title{font-weight:600}
+    .meta .artist{color:var(--muted);font-size:13px}
+    footer{border-top:1px solid rgba(255,255,255,0.03);margin-top:48px;padding:24px 0;color:var(--muted);font-size:13px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.tracks{grid-template-columns:1fr}.container{padding:20px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">OASIS COMPLEX</div>
+      <nav>
+        <a href="#">Shop</a>
+        <a href="#">Work</a>
+        <a href="#">About</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Oasis Complex — playlist</h1>
+        <p>Curated playlist and mixes. A selection of records and mixes that inform the Oasis Complex sound.</p>
+        <div class="cta">
+          <a class="btn" href="#spotify">Listen on Spotify</a>
+          <a class="btn" href="#soundcloud">Listen on SoundCloud</a>
+        </div>
+      </div>
+      <div class="playlist-card">
+        <div id="spotify">
+          <iframe src="https://open.spotify.com/embed/playlist/3Wb8f87vAgVDZD1xnZrfjR" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+        </div>
+        <div id="soundcloud" style="margin-top:16px"></div>
+      </div>
+    </section>
+    <section class="tracks">
+      <div class="track">
+        <img src="https://i.scdn.co/image/ab67616d0000b273e6c8b4a6f2e5c4b3f4d7b8a9" alt="art" />
+        <div class="meta"><div class="title">Track Title One</div><div class="artist">Artist Name • 3:42</div></div>
+      </div>
+      <div class="track">
+        <img src="https://i.scdn.co/image/ab67616d0000b273a1b2c3d4e5f60718293a4b5c" alt="art" />
+        <div class="meta"><div class="title">Track Title Two</div><div class="artist">Artist Name • 4:12</div></div>
+      </div>
+      <div class="track">
+        <img src="https://i.scdn.co/image/ab67616d0000b273d4c5b6a7e8f90123456789ab" alt="art" />
+        <div class="meta"><div class="title">Track Title Three</div><div class="artist">Artist Name • 5:01</div></div>
+      </div>
+      <div class="track">
+        <img src="https://i.scdn.co/image/ab67616d0000b273111213141516171819202122" alt="art" />
+        <div class="meta"><div class="title">Track Title Four</div><div class="artist">Artist Name • 2:58</div></div>
+      </div>
+    </section>
+    <footer>© OASIS COMPLEX — curated playlists • follow on Instagram @oasiscomplex</footer>
+  </div>
+</body>
+</html>
